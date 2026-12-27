@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kanso — Az harca. Net yaşa.</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #050706;
+      --card: #111312;
+      --border: rgba(255, 255, 255, 0.09);
+      --text: #f5f5f7;
+      --muted: #8e9490;
+      --accent: #25c97a;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      background: radial-gradient(circle at 50% 0%, rgba(37, 201, 122, 0.12), transparent 50%), var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .card {
+      width: 100%;
+      max-width: 440px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 28px;
+      padding: 36px 28px;
+      text-align: center;
+    }
+    .logo {
+      width: 72px;
+      height: 72px;
+      margin: 0 auto 20px;
+      display: block;
+    }
+    h1 {
+      font-size: 32px;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      margin-bottom: 8px;
+    }
+    p {
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.55;
+      margin-bottom: 28px;
+    }
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    a {
+      display: block;
+      text-decoration: none;
+      color: var(--text);
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 13px 18px;
+      font-size: 15px;
+      font-weight: 600;
+      transition: background 0.18s ease, border-color 0.18s ease;
+    }
+    a:hover {
+      background: rgba(37, 201, 122, 0.12);
+      border-color: rgba(37, 201, 122, 0.4);
+    }
+    footer {
+      margin-top: 24px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <svg class="logo" viewBox="0 0 600 600" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Kanso">
+      <rect width="600" height="600" rx="135" fill="#0B0E0D" />
+      <path d="M464.58 278.33 A166 166 0 1 1 321.67 135.42" stroke="#25C97A" stroke-width="56" stroke-linecap="round" fill="none" />
+      <circle cx="417.38" cy="182.62" r="31.5" fill="#FFFFFF" />
+    </svg>
+    <h1>kanso</h1>
+    <p>Az harca. Net yaşa. · Spend less. Live clearer.<br />iOS kişisel harcama &amp; bütçe takip uygulaması.</p>
+    <div class="links">
+      <a href="privacy.html">Gizlilik Politikası · Privacy Policy</a>
+      <a href="terms.html">Kullanım Koşulları · Terms of Use</a>
+    </div>
+    <footer>© 2026 Kanso · support@kanso.app</footer>
+  </main>
+</body>
+</html>
